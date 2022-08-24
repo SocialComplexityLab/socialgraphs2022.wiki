@@ -1,4 +1,7 @@
-#### About Network Science
+#### About network science
 
 * *Network Science* by Albert-Laszlo Barabasi. It's freely available [here](http://barabasi.com/networksciencebook/).
+
+#### About natural language processing (NLP)
+
 * *Natural Language Processing with Python (NLPP)* by Steven Bird, Ewan Klein, and Edward Loper. It's freely available [here](http://www.nltk.org/book/)
