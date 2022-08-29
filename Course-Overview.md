@@ -1,3 +1,2 @@
 Here is the course overview
-
-![Course Overview](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/files/course_overview.png)
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSvJJM-L3Nvygw77bV40E2pAlSjefg_opovE5tzA5ZPk-UtKN047p3HjvXXcoBbuEQuT_jgTcaqR6kU/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
