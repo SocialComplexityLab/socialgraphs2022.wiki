@@ -5,10 +5,7 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 The class is taught flipped classroom style, where the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the ***Before week 1*** lecture to learn more.
 
 **Slack Workspace**
-* [Here](https://join.slack.com/t/dtu-jjn8987/shared_invite/zt-1f1wdrgpj-S2hXHKHBPhofzQsejoahbQ) you can find the Slack Workspace!
-
-
-
+* You can find the slack workspace [here](https://join.slack.com/t/dtu-jjn8987/shared_invite/zt-1f1wdrgpj-S2hXHKHBPhofzQsejoahbQ)!
 
 **Lectures**
 * **[Before week 1](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2022/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
