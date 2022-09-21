@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 * You can find the slack workspace [here](https://join.slack.com/t/dtu-jjn8987/shared_invite/zt-1f1wdrgpj-S2hXHKHBPhofzQsejoahbQ)!
 
 **Assignments**
-* Assignment 1 will be available [here]() around 16:00 on September 21, 2022.
+* Assignment 1 will be available [here](https://github.com/SocialComplexityLab/socialgraphs2022/blob/main/assignments/Assignment1.ipynb) around 16:00 on September 21, 2022.
 
 **Lectures**
 * **[Before week 1](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2022/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
