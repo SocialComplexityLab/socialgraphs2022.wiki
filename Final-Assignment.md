@@ -42,7 +42,7 @@ But other than that, there are no constraints on the video format. And we do app
 
 Ok. So a paper and a finding. What's that about? 
 
-** What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. 
+**What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. 
 By asking you to present a finding, what I want is for you to think carefully about the results of your analyses. What is it that you learn through your analysis? 
 Once you can answer that, you have the first steps towards a real research finding 🤓**
 
