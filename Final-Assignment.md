@@ -52,11 +52,17 @@ The deliverables for Project Assignment B are.
 
 ## More about the paper
 
+Click on the link below to hear me talk about the elements of scientific papers. What to put in this one
+
 [![link to video](https://img.youtube.com/vi/vtppZ3wDVGs/0.jpg)](https://www.youtube.com/watch?v=vtppZ3wDVGs)
 
-[Article template (overleaf)](https://www.overleaf.com/latex/templates/template-for-preparing-your-research-report-submission-to-pnas-using-overleaf/fzcbzjvpvnxn)
+The paper should have all the elements that are in the templates (links below): Abstract, Significance Statement, Introduction, Results, Discussion. In the video I talk about tips & tricks that will bring success.
 
-[Article template (MS Word)](https://www.pnas.org/pb-assets/authors/PNASTemplateforMainManuscript-1645821915200.docx)
+**BUT YOU ONLY HAVE  MAX 5 PAGES** (incl references) and max 5 figures. Less/shorter is OK, longer is not OK.
+
+Link to templates here
+* [Article template (overleaf)](https://www.overleaf.com/latex/templates/template-for-preparing-your-research-report-submission-to-pnas-using-overleaf/fzcbzjvpvnxn)
+* [Article template (MS Word)](https://www.pnas.org/pb-assets/authors/PNASTemplateforMainManuscript-1645821915200.docx)
 
 ## More on the explainer notebook
 
