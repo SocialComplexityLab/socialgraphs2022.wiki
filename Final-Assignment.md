@@ -1,8 +1,12 @@
 # Project Assignments Overview 
 
-The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off what you can do. It's a mini-research project, where you can use network science and simple NLP to learn something about the real world.
+The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. The goal is ambitions because we want you to try to examine your dataset and ***learn something new***. Something new that you've learned is also called a "research finding". This means that you can write a scientific paper about it. 
 
-Here are some example datasets that it might be fun to work with
+It doesn't have to be something super fancy. Maybe it's just that the houses in Game of Thrones don't align with the communities in the networks ... or that the most important character in the Simpson's is Moe the bartender. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious.  
+
+We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off that you can use these tools to learn about the world. 
+
+Here are some example datasets that it might be fun to work with. 
 
 * Specialized wikis for whatever you're into. E.g. 
    * [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
@@ -16,6 +20,8 @@ Here are some example datasets that it might be fun to work with
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
 * And _new ideas for datasets are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
 
+**Combining datasets is encouraged to learn new things** (e.g. how the weather impacts network structures or something)
+
 You will be working together in groups just as for the first two assignments.
 
 ## Project Assignment A 
@@ -28,23 +34,23 @@ The first part of the final project is **a 2 minute movie**, which should explai
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
   - What is the text you will be analyzing?
-  - How will you tie the two together?
+  - How will you tie networks and text together in your paper?
 
 But other than that, there are no constraints on the video format. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
-
-I've put some example videos here for your viewing pleasure https://github.com/suneman/socialgraphs2016/wiki/Videos
 
 > Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
 ## Project Assignment B
 
-The deliverables for the Final project will be
+The deliverables for Project Assignment B are.
 
 * **A Paper**. The paper should contain your analysis, it should tell the story about the data that you're interested in getting across. 
-* **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected this particular dataset, explanations of your choices regarding network analysis, etc. You should link to the notebook from the site. 
+* **An Explainer Notebook**. The Notebook should contain all the behind the scenes stuff, You should link to the notebook from the paper (in the *Methods* section). 
 
 ## More about the paper
+
+[![link to video](https://img.youtube.com/vi/vtppZ3wDVGs/0.jpg)](https://www.youtube.com/watch?v=vtppZ3wDVGs)
 
 [Article template (overleaf)](https://www.overleaf.com/latex/templates/template-for-preparing-your-research-report-submission-to-pnas-using-overleaf/fzcbzjvpvnxn)
 
