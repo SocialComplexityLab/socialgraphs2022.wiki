@@ -1,10 +1,8 @@
 # Project Assignments Overview 
 
-The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. The goal is ambitions because we want you to try to examine your dataset and ***learn something new***. Something new that you've learned is also called a "research finding". This means that you can write a scientific paper about it. 
+The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. The goal is ambitions because we want you to try to examine your dataset and ***learn something new***. Something new that you've learned is also called a "research finding". This means that you can write a scientific paper about it. (You may be thinking. What!? What? That's too much!! But not to worry, we will guide you. More on this below.
 
-It doesn't have to be something super fancy. Maybe it's just that the houses in Game of Thrones don't align with the communities in the networks ... or that the most important character in the Simpson's is Moe the bartender. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious.  
-
-We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off that you can use these tools to learn about the world. 
+The point is simply that we've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off that you can use these tools to learn about the world. 
 
 Here are some example datasets that it might be fun to work with. 
 
@@ -42,6 +40,10 @@ But other than that, there are no constraints on the video format. And we do app
 > 
 
 ## Project Assignment B
+
+Ok. So a paper and a finding. What's that about. What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. By asking you to present a finding, what I want is for you to think carefully about the results of your analyses. What is it that you find?
+
+It doesn't have to be something super fancy. Maybe your finding is just that the houses in Game of Thrones don't align with the communities in the networks. Then think about why that's the case given what you know about the show, and run further analyses to support and expand your theories. Or you find that the most important character in the Simpson's is Moe the bartender, then you confirm using additional centrality measures and investigate if this changes over time in the episodes. And when change-points happen. Etc. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious - I'm giving these examples to provide a sense that it's perhaps not so hard.
 
 The deliverables for Project Assignment B are.
 
