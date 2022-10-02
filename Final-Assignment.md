@@ -27,7 +27,6 @@ You will be working together in groups just as for the first two assignments.
 The first part of the final project is **a 2 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (what is the idea?, why is it interesting? which datasets did you need to explore the idea?, how did you download them)
-* An outline on the elements you'll need to get to your goal & the implementation plan..  
 * A walk-through of your preliminary data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
@@ -41,7 +40,11 @@ But other than that, there are no constraints on the video format. And we do app
 
 ## Project Assignment B
 
-Ok. So a paper and a finding. What's that about. What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. By asking you to present a finding, what I want is for you to think carefully about the results of your analyses. What is it that you find?
+Ok. So a paper and a finding. What's that about? 
+
+> What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. 
+> By asking you to present a finding, what I want is for you to think carefully about the results of your analyses. What is it that you learn through your analysis? 
+> Once you can answer that, you have the first steps towards a real research finding.
 
 It doesn't have to be something super fancy. Maybe your finding is just that the houses in Game of Thrones don't align with the communities in the networks. Then think about why that's the case given what you know about the show, and run further analyses to support and expand your theories. Or you find that the most important character in the Simpson's is Moe the bartender, then you confirm using additional centrality measures and investigate if this changes over time in the episodes. If you find change-points, when do they happen. Etc. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious - I'm giving these examples to provide a sense that it's perhaps not so hard.
 
