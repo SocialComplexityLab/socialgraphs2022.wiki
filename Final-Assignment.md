@@ -18,7 +18,7 @@ Here are some example datasets that it might be fun to work with.
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
 * And _new ideas for datasets are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
 
-**Combining datasets is encouraged to learn new things** (e.g. how the weather impacts network structures or something)
+**Combining datasets is encouraged**. This is a top way to learn new things (e.g. how the weather impacts network structures on Reddit or something)
 
 You will be working together in groups just as for the first two assignments.
 
@@ -43,12 +43,12 @@ But other than that, there are no constraints on the video format. And we do app
 
 Ok. So a paper and a finding. What's that about. What I'm trying to do is to push you to go beyond simply running the analyses we did on the superheros and actually use your skills to do some science. By asking you to present a finding, what I want is for you to think carefully about the results of your analyses. What is it that you find?
 
-It doesn't have to be something super fancy. Maybe your finding is just that the houses in Game of Thrones don't align with the communities in the networks. Then think about why that's the case given what you know about the show, and run further analyses to support and expand your theories. Or you find that the most important character in the Simpson's is Moe the bartender, then you confirm using additional centrality measures and investigate if this changes over time in the episodes. And when change-points happen. Etc. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious - I'm giving these examples to provide a sense that it's perhaps not so hard.
+It doesn't have to be something super fancy. Maybe your finding is just that the houses in Game of Thrones don't align with the communities in the networks. Then think about why that's the case given what you know about the show, and run further analyses to support and expand your theories. Or you find that the most important character in the Simpson's is Moe the bartender, then you confirm using additional centrality measures and investigate if this changes over time in the episodes. If you find change-points, when do they happen. Etc. Perhaps you have a hypothesis that you'd like to disprove. You can of course also be much more ambitious - I'm giving these examples to provide a sense that it's perhaps not so hard.
 
 The deliverables for Project Assignment B are.
 
-* **A Paper**. The paper should contain your analysis, it should tell the story about the data that you're interested in getting across. 
-* **An Explainer Notebook**. The Notebook should contain all the behind the scenes stuff, You should link to the notebook from the paper (in the *Methods* section). 
+* **A Paper** (``.pdf format). The paper should contain your analysis, it should tell the story about the data and the research finding. 
+* **An Explainer Notebook** (`.ipynb` format). The Notebook should contain all the behind the scenes stuff, You should link to the notebook from the paper (in the *Methods* section). 
 
 ## More about the paper
 
@@ -56,7 +56,7 @@ Click on the link below to hear me talk about the elements of scientific papers.
 
 [![link to video](https://img.youtube.com/vi/vtppZ3wDVGs/0.jpg)](https://www.youtube.com/watch?v=vtppZ3wDVGs)
 
-The paper should have all the elements that are in the templates (links below): Abstract, Significance Statement, Introduction, Results, Discussion. In the video I talk about tips & tricks that will bring success.
+The paper should have all the elements that are in the templates (links below): Abstract, Significance Statement, Introduction, Results, Discussion. In the video I talk about tips & tricks that will bring success. Also use the template's author contributions (it is not OK simply to write "All group members contributed equally".).
 
 **BUT YOU ONLY HAVE  MAX 5 PAGES** (incl references) and max 5 figures. Less/shorter is OK, longer is not OK.
 
@@ -64,47 +64,32 @@ Link to templates here
 * [Article template (overleaf)](https://www.overleaf.com/latex/templates/template-for-preparing-your-research-report-submission-to-pnas-using-overleaf/fzcbzjvpvnxn)
 * [Article template (MS Word)](https://www.pnas.org/pb-assets/authors/PNASTemplateforMainManuscript-1645821915200.docx)
 
-## More on the explainer notebook
-
-The notebook should contain your analysis and code. Please structure it into the following 4 sections
-
-1. Motivation 
-  - What is your dataset? 
-  - Why did you choose this/these particular dataset(s)? 
-  - What was your goal for the end user's experience? 
-2. Basic stats. Let's understand the dataset better
-  - Write about your choices in data cleaning and preprocessing
-  - Write a short section that discusses the dataset stats (here you can recycle the work you did for Project Assignment A)
-3. Tools, theory and analysis. Describe the process of theory to insight 
-  - Talk about how you've worked with text, including regular expressions, unicode, etc.
-  - Describe which network science tools and data analysis strategies you've used, how those network science measures work, and why the tools you've chosen are right for the problem you're solving. 
-  - How did you use the tools to understand your dataset?
-4. Discussion. Think critically about your creation 
-  - What went well?, 
-  - What is still missing? What could be improved?, Why? 
-
-5. Contributions. Who did what?
-
-  - You should write (just briefly) which group member was the main responsible for which elements of the assignment. (I want you guys to understand every part of the assignment, but usually there is someone who took lead role on certain portions of the work. That’s what you should explain).
-
-  - It is **not** OK simply to write "All group members contributed equally".
-
-#### Some additional notes:
 Make sure that you use references when they're needed and follow academic standards.
 
-I **envision *Part 3: Tools, theory and analysis* as the central part of the assignment**, where you basically go through the steps in the analysis. So the structure of this part would be something like
+**TIP**: When you have an idea for analysis, do a search to see if someone already studied your dataset - or the question you're interested in. There are lots of cool analyses out there that could be an inspiration. And it's OK to use that stuff, just remember to cite the work that you're drawing on (if you copy without citing, then it's cheating ... don't cheat).
 
-* Explain the overall idea
-* Analysis step 1
-   1. explain what you're interested in
-   2. explain the tool
-   3. apply the tool
-   4. discuss the outcome
-* Analysis step 2
-   1. explain what you're interested in
-   2. explain the tool
-   3. apply the tool
-   4. discuss the outcome
-* Analysis step 3, 
-   - ... and so on until the analysis is done
+## More on the explainer notebook
+
+The notebook should contain the code for your analyses. We appreciate if notebooks are commented and structured nicely. In addition, you can include the following information
+
+* Data and Stats. 
+  - Write in more detail about your choices in data cleaning and preprocessing
+  - Did you do analyses / calculate statistics that didn't make it to the main text, put them here.
+
+> Handing in the assignment: Simply upload your `.pdf` to [peergrade](http://peergrade.io/). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date).
+> 
+
+# What we look at when we grade
+
+* The main point is to show off what you've learned in the course, so the first thing is to make sure your dataset contains both networks and text.
+* That you did a thorough analysis that shows what you've learned in the class. (And we can only know about this if you **use** and show key parts of that analysis in the paper itself.)
+* Did you manage to get to a research finding about your dataset? (And not just reproduce the analyses from the lectures on your own dataset)
+* All the formal things in the [paper-writing video](https://www.youtube.com/watch?v=vtppZ3wDVGs). Good abstract, Intro, etc. Informative figures with thoughtful captions, etc. The right references. Readable text.
+* A well structured explainer notebook.
+
+# Frequently asked questions
+* **Q**: May I use methods for analyses we didn't learn in class?
+  - A: Yes for sure! But remember that the point is to show off what you've learned in the class, so using tools from network science and NLP is essential.
+* **Q**: My network only has 50 nodes, is that enough? 
+  - A: Hmm. That's a tough question to answer. My best guess is "probably not". But it could be that you have interesting temporal information and lots of textual data for your network, perhaps it could be great. If in doubt, come and talk to me.
 
