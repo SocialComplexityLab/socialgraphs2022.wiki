@@ -50,7 +50,7 @@ It doesn't have to be something super fancy. Maybe your finding is just that the
 
 The deliverables for Project Assignment B are.
 
-* **A Paper** (``.pdf format). The paper should contain your analysis, it should tell the story about the data and the research finding. 
+* **A Paper** (`.pdf` format). The paper should contain your analysis, it should tell the story about the data and the research finding. 
 * **An Explainer Notebook** (`.ipynb` format). The Notebook should contain all the behind the scenes stuff, You should link to the notebook from the paper (in the *Methods* section). 
 
 ## More about the paper
