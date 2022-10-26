@@ -9,6 +9,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 **Assignments**
 * Assignment 1 is available [here](https://github.com/SocialComplexityLab/socialgraphs2022/blob/main/assignments/Assignment1.ipynb).
+* Assignment 2 is available [here](https://github.com/SocialComplexityLab/socialgraphs2022/blob/main/assignments/Assignment2.ipynb).
 
 **Lectures**
 * **[Before week 1](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2022/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
