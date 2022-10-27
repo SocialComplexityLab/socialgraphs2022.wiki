@@ -57,7 +57,7 @@ The deliverables for Project Assignment B are.
 
 Click on the link below to hear me talk about the elements of scientific papers. 
 
-**IT IS SUPER IMPORTANT THAT YOU WATCH THIS VIDEO. IT HAS A LOT OF CRUCIAL INFORMATION**
+**IT IS SUPER IMPORTANT THAT YOU WATCH THIS VIDEO BEFORE YOU START WRITING THE PAPER. IT HAS A LOT OF INFORMATION WHICH WILL HELP YOU ACHIEVE A GOOD GRADE**
 
 [![link to video](https://img.youtube.com/vi/vtppZ3wDVGs/0.jpg)](https://www.youtube.com/watch?v=vtppZ3wDVGs)
 
